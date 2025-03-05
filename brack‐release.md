@@ -31,7 +31,7 @@ brack-release update [major|minor|patch]
 リリース作業は以上です。取り消し操作については未実装なのでリリースの実行には十分気を付けてください。
 
 ### RCを更新する場合
-RCを更新してプレリリースを行いたい場合には、git treeがcleanな状態で以下のコマンドを実行します。
+RCを更新してプレリリースを行いたい場合には、リリース準備ブランチ上で、git treeがcleanな状態で以下のコマンドを実行します。
 
 ```sh
 brack-release update rc
